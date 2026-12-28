@@ -5,4 +5,10 @@
     <string name="title_activity_spotify">SpotifyActivity</string>
     <string name="title_activity_card">CardActivity</string>
     <string name="title_activity_card2">CardActivity2</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_search_screen">SearchScreen</string>
+    <string name="title_activity_edit_profile">EditProfileActivity</string>
+    <string name="title_activity_forget_password">ForgetPasswordActivity</string>
 </resources>

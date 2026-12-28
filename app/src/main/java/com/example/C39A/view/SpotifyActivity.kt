@@ -1,4 +1,4 @@
-package com.example.C39A
+package com.example.C39A.view
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -29,10 +29,10 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.C39A.R
 
 class SpotifyActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -72,7 +72,7 @@ fun SpotifyBody(){
                     ) {
                         Icon(
                             modifier = Modifier.size(30.dp),
-                            painter = painterResource(com.example.C39A.R.drawable.baseline_notifications_none_24),
+                            painter = painterResource(R.drawable.baseline_notifications_none_24),
                             contentDescription = "notification"
                         )
                     }
@@ -81,7 +81,7 @@ fun SpotifyBody(){
                     ) {
                         Icon(
                             modifier = Modifier.size(30.dp),
-                            painter = painterResource(com.example.C39A.R.drawable.baseline_history_24),
+                            painter = painterResource(R.drawable.baseline_history_24),
                             contentDescription = "history"
                         )
                     }
@@ -90,7 +90,7 @@ fun SpotifyBody(){
                     ) {
                         Icon(
                             modifier = Modifier.size(30.dp),
-                            painter = painterResource(com.example.C39A.R.drawable.baseline_settings_24),
+                            painter = painterResource(R.drawable.baseline_settings_24),
                             contentDescription = "history"
                         )
                     }
@@ -108,7 +108,7 @@ fun SpotifyBody(){
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.cobweb),
+                        painter = painterResource(R.drawable.cobweb),
                         contentDescription = "cobweb",
                         modifier = Modifier
                             .clip(shape = CircleShape)
@@ -122,7 +122,7 @@ fun SpotifyBody(){
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.yorushika),
+                        painter = painterResource(R.drawable.yorushika),
                         contentDescription = "yorushika",
                         modifier = Modifier
                             .clip(shape = CircleShape)
@@ -136,7 +136,7 @@ fun SpotifyBody(){
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.blink182),
+                        painter = painterResource(R.drawable.blink182),
                         contentDescription = "blink 182",
                         modifier = Modifier
                             .clip(shape = CircleShape)
@@ -153,7 +153,7 @@ fun SpotifyBody(){
         ) {
             Column() {
                 Image(
-                    painter = painterResource(com.example.C39A.R.drawable.spotify2025wrap),
+                    painter = painterResource(R.drawable.spotify2025wrap),
                     contentDescription = "blink 182",
                     modifier = Modifier
                         .height(100.dp)
@@ -181,7 +181,7 @@ fun SpotifyBody(){
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.topsong),
+                        painter = painterResource(R.drawable.topsong),
                         contentDescription = "top song",
                         modifier = Modifier
                             .height(180.dp)
@@ -203,7 +203,7 @@ fun SpotifyBody(){
                         .padding( 5.dp, 0.dp)
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.artisttowatch),
+                        painter = painterResource(R.drawable.artisttowatch),
                         contentDescription = "artist to watch",
                         modifier = Modifier
                             .height(180.dp)
@@ -238,7 +238,7 @@ fun SpotifyBody(){
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.oliviarodrigo),
+                        painter = painterResource(R.drawable.oliviarodrigo),
                         contentDescription = "top song",
                         modifier = Modifier
                             .height(180.dp)
@@ -260,7 +260,7 @@ fun SpotifyBody(){
                         .padding( 5.dp, 0.dp)
                 ) {
                     Image(
-                        painter = painterResource(com.example.C39A.R.drawable.axix),
+                        painter = painterResource(R.drawable.axix),
                         contentDescription = "artist to watch",
                         modifier = Modifier
                             .height(180.dp)

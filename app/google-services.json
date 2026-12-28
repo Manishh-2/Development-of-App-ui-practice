@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "72253189542",
+    "firebase_url": "https://c39a-afd7d-default-rtdb.firebaseio.com",
+    "project_id": "c39a-afd7d",
+    "storage_bucket": "c39a-afd7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72253189542:android:d24784be20ab5535777367",
+        "android_client_info": {
+          "package_name": "com.example.C39A"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChbl4ze5eDflExynP0lG61SfEBiGmhP4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

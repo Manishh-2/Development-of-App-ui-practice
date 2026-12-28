@@ -1,6 +1,5 @@
-package com.example.C39A
+package com.example.C39A.view
 
-import android.R
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -16,56 +15,44 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ButtonDefaults.buttonColors
 import androidx.compose.material3.ElevatedButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.fromColorLong
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.modifier.modifierLocalConsumer
-import androidx.compose.ui.platform.rememberNestedScrollInteropConnection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.sp
 import com.example.C39A.ui.theme.LightBlue
-import com.example.C39A.ui.theme.MyApplicationTheme
 import com.example.C39A.ui.theme.Purple40
-import org.intellij.lang.annotations.JdkConstants
-import java.nio.file.WatchEvent
 
-class ProfileActivity : ComponentActivity() {
+class InstaProfileActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            ProfileBody()
+            InstaProfileBody()
 
         }
     }
 }
 
 @Composable
-fun ProfileBody(){
+fun InstaProfileBody(){
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -188,7 +175,7 @@ fun ProfileBody(){
                     .weight(1f)
                     .padding(4.dp),
                 shape = RoundedCornerShape(12.dp),
-                colors = ButtonDefaults.buttonColors(
+                colors = buttonColors(
                     contentColor = Color.Unspecified,
                     containerColor = Purple40,
                 ),
@@ -205,7 +192,7 @@ fun ProfileBody(){
                     .weight(1f)
                     .padding(4.dp),
 
-                shape = RoundedCornerShape(12.dp),colors = ButtonDefaults.buttonColors(
+                shape = RoundedCornerShape(12.dp),colors = buttonColors(
                     contentColor = Color.Unspecified,
                     containerColor = LightBlue,
                 ),
@@ -222,7 +209,7 @@ fun ProfileBody(){
                 modifier = Modifier
                     .weight(0.5f)
                     .padding(4.dp),
-                shape = RoundedCornerShape(12.dp),colors = ButtonDefaults.buttonColors(
+                shape = RoundedCornerShape(12.dp),colors = buttonColors(
                     contentColor = Color.Unspecified,
                     containerColor = LightBlue,
                 ),
@@ -310,6 +297,6 @@ fun ProfileBody(){
 
 @Preview
 @Composable
-fun ProfileReview(){
-    ProfileBody()
+fun InstaProfileReview(){
+    InstaProfileBody()
 }

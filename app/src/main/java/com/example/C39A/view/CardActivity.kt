@@ -1,6 +1,5 @@
-package com.example.C39A
+package com.example.C39A.view
 
-import android.graphics.Paint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -20,8 +19,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilterChipDefaults.shape
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -36,7 +33,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.C39A.ui.theme.MyApplicationTheme
+import com.example.C39A.R
 import com.example.C39A.ui.theme.dargreen
 
 class CardActivity : ComponentActivity() {
@@ -76,7 +73,7 @@ fun CardBody() {
             }
             Column() {
                 Image(
-                    painter = painterResource(com.example.C39A.R.drawable.boss),
+                    painter = painterResource(R.drawable.boss),
                     contentDescription = "Family",
                     modifier = Modifier
                         .clip(shape = CircleShape)
@@ -114,7 +111,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.textbook),
+                            painter = painterResource(R.drawable.textbook),
                             contentDescription = null,
                             modifier = Modifier
                                 .height(80.dp)
@@ -154,7 +151,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.address),
+                            painter = painterResource(R.drawable.address),
                             contentDescription = null,
                             modifier = Modifier
                                 .height(80.dp)
@@ -203,7 +200,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.character),
+                            painter = painterResource(R.drawable.character),
                             contentDescription = null,
                             modifier = Modifier
                                 .height(80.dp)
@@ -243,7 +240,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.bankcard),
+                            painter = painterResource(R.drawable.bankcard),
 
                             contentDescription = null,
                             modifier = Modifier
@@ -293,7 +290,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.logistics),
+                            painter = painterResource(R.drawable.logistics),
                             contentDescription = null,
                             modifier = Modifier
                                 .height(80.dp)
@@ -333,7 +330,7 @@ fun CardBody() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.password),
+                            painter = painterResource(R.drawable.password),
 
                             contentDescription = null,
                             modifier = Modifier
@@ -383,7 +380,7 @@ fun CardBody() {
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Image(
-                            painter = painterResource(com.example.C39A.R.drawable.setting),
+                            painter = painterResource(R.drawable.setting),
 
                             contentDescription = null,
                             modifier = Modifier
